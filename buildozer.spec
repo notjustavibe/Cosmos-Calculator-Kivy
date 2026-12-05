@@ -13,7 +13,7 @@ source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
 source.exclude_dirs = bin,.buildozer,venv,__pycache__
 
-version = 1.0
+version = 1.1
 
 # The app only needs Python and Kivy
 requirements = python3,kivy
